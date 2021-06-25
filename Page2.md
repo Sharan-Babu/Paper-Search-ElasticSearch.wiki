@@ -1,1 +1,1 @@
-Creting new pages in Wiki!
+Creating new pages in Wiki!
